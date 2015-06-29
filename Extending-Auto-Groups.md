@@ -221,4 +221,4 @@ Not to worry. Your new Auto Group type classes should automatically be available
 
 ### Resources
 
-[Download Code Files](https://www.phpbb.com/customise/db/download/114896) - Download an extension that puts all of the code described above into simple working demo extension.
+[Download Code Files](https://www.phpbb.com/customise/db/download/117021) - Download all of the code described above packaged as a simple demo extension for further reference.
