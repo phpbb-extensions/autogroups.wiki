@@ -104,19 +104,19 @@ public function check($user_row, $options = array())
 Your extension's `services.yml` file should contain a service definition for your Auto Group type class(es). The service name should be an exact match with the `get_condition_type()` method:
 
 ```yml
-vendor.extension.autogroups.type.example:			# change this for your extension
-	class: vendor\extension\conditions\type\example # change this for your extension
-	scope: prototype
-	arguments:
-		- @service_container
-		- @dbal.conn
-		- @user
-		- %core.table_prefix%autogroups_rules
-		- %core.table_prefix%autogroups_types
-		- %core.root_path%
-		- %core.php_ext%
-	tags:
-		- { name: phpbb.autogroups.type }
+vendor.extension.autogroups.type.example:            # change this for your extension
+    class: vendor\extension\conditions\type\example # change this for your extension
+    scope: prototype
+    arguments:
+        - @service_container
+        - @dbal.conn
+        - @user
+        - %core.table_prefix%autogroups_rules
+        - %core.table_prefix%autogroups_types
+        - %core.root_path%
+        - %core.php_ext%
+    tags:
+        - { name: phpbb.autogroups.type }
 ```
 
 ### Calling Auto Group Type Classes
@@ -127,11 +127,11 @@ There are three possible ways to call your Auto Groups classes:
 
 ```yml
 vendor.extension.listener:
-	class: vendor\extension\event\listener
-	arguments:
-		- @?phpbb.autogroups.manager   # The ? defines this as an optional dependency
-	tags:
-		- { name: event.listener }
+    class: vendor\extension\event\listener
+    arguments:
+        - @?phpbb.autogroups.manager   # The ? defines this as an optional dependency
+    tags:
+        - { name: event.listener }
 ```
 
 ```php
