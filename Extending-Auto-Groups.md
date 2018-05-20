@@ -106,15 +106,8 @@ Your extension's `services.yml` file should contain a service definition for you
 ```yml
 vendor.extension.autogroups.type.example:            # change this for your extension
     class: vendor\extension\conditions\type\example # change this for your extension
-    scope: prototype
-    arguments:
-        - '@service_container'
-        - '@dbal.conn'
-        - '@user'
-        - '%core.table_prefix%autogroups_rules'
-        - '%core.table_prefix%autogroups_types'
-        - '%core.root_path%'
-        - '%core.php_ext%'
+    shared: false
+    parent: phpbb.autogroups.type.base
     tags:
         - { name: phpbb.autogroups.type }
 ```
