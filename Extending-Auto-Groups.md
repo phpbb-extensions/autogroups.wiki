@@ -122,7 +122,7 @@ There are three possible ways to call your Auto Groups classes:
 vendor.extension.listener:
     class: vendor\extension\event\listener
     arguments:
-        - @?phpbb.autogroups.manager   # The ? defines this as an optional dependency
+        - '@?phpbb.autogroups.manager'   # The ? defines this as an optional dependency
     tags:
         - { name: event.listener }
 ```
