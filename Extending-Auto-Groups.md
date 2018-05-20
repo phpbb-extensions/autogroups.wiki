@@ -108,13 +108,13 @@ vendor.extension.autogroups.type.example:            # change this for your exte
     class: vendor\extension\conditions\type\example # change this for your extension
     scope: prototype
     arguments:
-        - @service_container
-        - @dbal.conn
-        - @user
-        - %core.table_prefix%autogroups_rules
-        - %core.table_prefix%autogroups_types
-        - %core.root_path%
-        - %core.php_ext%
+        - '@service_container'
+        - '@dbal.conn'
+        - '@user'
+        - '%core.table_prefix%autogroups_rules'
+        - '%core.table_prefix%autogroups_types'
+        - '%core.root_path%'
+        - '%core.php_ext%'
     tags:
         - { name: phpbb.autogroups.type }
 ```
